@@ -1,0 +1,126 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Vazirmatn', 'sans-sesrif';
+    background: radial-gradient(circle at top, #ff9ddc, #2c003e);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.wrapper{
+    position: relative;
+}
+
+.flower-frame{
+    position: absolute;
+    top: -35px;
+    right: -35px;
+    width: 100px;
+    height: 100px;
+    background-color: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    box-shadow: 0 0 20px #ff87d0;
+    display: flex;
+    align-items: center;
+    backdrop-filter: blur(8px);
+    z-index: 5; 
+    overflow: hidden;
+}
+
+.flower{
+    position: relative;
+    width: 60px;
+    height: 60px;
+    animation: spin 6s linear infinite; 
+}
+
+.petal{
+    position: absolute;
+    width: 20px;
+    height: 30px;
+    background: #ff90d4;
+    border-radius: 50% 50% 0 ;
+    transform-origin: bottom center;
+    opacity: 0.95;
+    animation: pulse 2s ease-in-out infinite alternate;
+}
+
+.p1{transform: rotate(0deg) translateY(-20px);}
+.p2{transform: rotate(72deg) translateY(-20px);} 
+.p3{transform: rotate(144deg) translateY(-20px);}
+.p4{transform: rotate(216deg) translateY(-20px);}
+.p5{transform: rotate(288deg) translateY(-20px);}
+
+@keyframes spin{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+
+/*Register Form*/
+.container{
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #ff87d0;
+    backdrop-filter: blur(10px);
+    animation: fadeInUp 1.5s ease;
+    width: 320px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.container h2{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0 ;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+input::placeholder{
+    color: #ffe0f6;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #ff64c9;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 12px;
+}
+
+button:hover{
+    background: #ff32a4;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff90d4;
+}
+
+@keyframes fadeInUp {
+    0%{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
